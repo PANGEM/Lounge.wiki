@@ -1,4 +1,4 @@
-# Welcome to the PANGEM ASC Wiki. (Disclaimer: the systems and methods described in this wiki and through this GitHub are patent pending)
+# Welcome to the PANGEM ASC Wiki.
 
 
 ## What is PANGEM ASC?

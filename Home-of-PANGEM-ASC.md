@@ -11,9 +11,9 @@ The inherent flaw is that a cryptocurrency pegged to an existing commodity canno
 
 PANGEM solves this problem by using internal mechanisms independent of outside economic influences to determine its value and regulate itself. That is, it does not need to be pegged to the USD or gold or any external economic index. It is free from the fiscal policy shackles of governments, banks, and international monetary institutions. 
 
-It makes this possible by 2 major mechanisms:
-1/ Macro control of total supply
-2/ Micro control of circulating supply
+It makes this possible by 2 major mechanisms:<br>
+1/ Macro control of total supply<br>
+2/ Micro control of circulating supply<br>
 
 PANGEM also solves an inherent weakness of all cryptocurrencies; that they are all designed as "hold" coins.
 What this means is that all current cryptocurrencies effectively operate as assets (even those designed as stable coins).
@@ -23,12 +23,14 @@ Even current "stable" coins have this inherent flaw. One might ask how can "stab
 A new breed of stable coins is trying to stabilise value by controlling the supply of coins. However, those cryptocurrencies have designed coin supply expansion to occur by rewarding current coin holders. If that is the case then the incentive to spend diminishes.
 The problem with "hold" cryptocurrencies is that the circulating supply is low and therefore can be very sensitive to volume fluctuations in the market.
 
-However PANGEM has resolved this "hold" syndrome through 3 minor mechanisms that together form the "Micro control of circulating supply":
-1/ Minting of New coins through **S**pending.
-2/ Minting of New coins through **S**taking.
-3/ Minting of New coins through **S**aving.
+However PANGEM has resolved this "hold" syndrome through 3 minor mechanisms that together form the "Micro control of circulating supply":<br>
+1/ Minting of New coins through **S**pending.<br>
+2/ Minting of New coins through **S**taking.<br>
+3/ Minting of New coins through **S**aving.<br>
 
 The rate of minting is intertwined and balanced between the 3 "S". If one method of minting is favored then that increases the incentives for the other methods. This creates an interplay between staker/spenders/savers.
 
 
 
+
+<sub> (Disclaimer: the systems and methods described in this wiki and through this GitHub are patent pending)

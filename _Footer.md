@@ -1,1 +1,1 @@
-<sub> (Disclaimer: the systems and methods described in this wiki and through this GitHub are patent pending)
+<sub> (Disclaimer: the systems and methods described in this wiki and throughout this GitHub are patent pending)

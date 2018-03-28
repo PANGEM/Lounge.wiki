@@ -33,4 +33,4 @@ The rate of minting is intertwined and balanced between the 3 "S". If one method
 
 
 
-<sub> (Disclaimer: the systems and methods described in this wiki and through this GitHub are patent pending)
+

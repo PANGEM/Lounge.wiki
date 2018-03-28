@@ -1,4 +1,4 @@
-# Welcome to the PANGEM ASC Wiki.
+# Welcome to the PANGEM ASC Wiki
 
 
 ## What is PANGEM ASC?
